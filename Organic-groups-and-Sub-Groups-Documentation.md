@@ -28,6 +28,3 @@ Step 1)  Download OG, OG subgroups, all dependencies, and all other OG modules i
 ![](https://cloud.githubusercontent.com/assets/19668228/15941159/db740d54-2e4c-11e6-9401-9a94a1b97c15.PNG)
 12)Success! Now you’re done, Drew has been gifted admin access to the main group, and now he has it in the subgroup as well.
 ![](https://cloud.githubusercontent.com/assets/19668228/15941163/db841104-2e4c-11e6-8658-b2570fe33192.PNG)
-
-This is the link to the directory
-[sample-2016-06-09T15-02-39.mysql.gz](https://github.com/Johns2MW/drupal-demonstration/files/307745/sample-2016-06-09T15-02-39.mysql.gz)
