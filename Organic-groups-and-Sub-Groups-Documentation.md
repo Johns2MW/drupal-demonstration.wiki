@@ -1,3 +1,5 @@
+Summary: This module, OG subgroups, allows for a hierarchical structure to be created within Drupal. This means that groups can be nested within each other, which allows for main groups, large groups with 'subgroups', smaller, more specific groups in it's audience. Some of the extra fields/rules that are now created with this submodule allow for the inheritance of users and permissions down hierarchical lines, which is what will be shown in the below steps. In simple terms, we're trying to get it so if we add an administrator to the main group, the user is also an administrator in all of the subgroups as well.
+
 Step 1)  Download OG, OG subgroups, all dependencies, and all other OG modules in the image below. 
  ![](https://cloud.githubusercontent.com/assets/19668228/15941150/db612d60-2e4c-11e6-8e56-a31073535e41.PNG)
 2) Create roles for your groups – I created two, a member, and an admin member. Insert your title for your role in the empty field, and then hit ‘add role’.
